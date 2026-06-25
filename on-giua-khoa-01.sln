@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "on-giua-khoa-01.api", "on-giua-khoa-01.api\on-giua-khoa-01.api.csproj", "{FBD9FB44-91EB-46B4-8D7A-4077384B4CF2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "on-giua-khoa-01.service", "on-giua-khoa-01.service\on-giua-khoa-01.service.csproj", "{2B9E43EF-226C-4FAE-A68E-0731AB4CCFC0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "on-giua-khoa-01.repository", "on-giua-khoa-01.repository\on-giua-khoa-01.repository.csproj", "{D15913CE-D730-43C8-9928-BFF64C30AE01}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FBD9FB44-91EB-46B4-8D7A-4077384B4CF2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FBD9FB44-91EB-46B4-8D7A-4077384B4CF2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FBD9FB44-91EB-46B4-8D7A-4077384B4CF2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FBD9FB44-91EB-46B4-8D7A-4077384B4CF2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2B9E43EF-226C-4FAE-A68E-0731AB4CCFC0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2B9E43EF-226C-4FAE-A68E-0731AB4CCFC0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2B9E43EF-226C-4FAE-A68E-0731AB4CCFC0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2B9E43EF-226C-4FAE-A68E-0731AB4CCFC0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D15913CE-D730-43C8-9928-BFF64C30AE01}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D15913CE-D730-43C8-9928-BFF64C30AE01}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D15913CE-D730-43C8-9928-BFF64C30AE01}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D15913CE-D730-43C8-9928-BFF64C30AE01}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
